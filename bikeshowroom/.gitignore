@@ -1,0 +1,43 @@
+# System/OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Application Logs & Temporary Output Files
+output.txt
+error_log
+php_errors.log
+
+# Generated Hash & Dev Files
+admin_hash.txt
+staff_hash.txt
+hashes.json
+generate_hashes.php
+setup_database.php
+seed_bikes.php
+fix_orders_table.php
+create_bookings_table.php
+update_db_schema.php
+update_db_payment.php
+
+# Backups and Archives
+legacy_backup/
+*.zip
+*.tar.gz
+*.sql.gz
+
+# Uploads & User Generated Content
+# Ignore everything in uploads except a possible .gitkeep
+uploads/*
+!uploads/.gitkeep
